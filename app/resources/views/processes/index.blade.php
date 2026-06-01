@@ -38,7 +38,7 @@
                 <td>{{ $process->status->name }}</td>
                 <td>
                     @if ($process->isFinished() && $process->file_save_path)
-                        <a href="{{ route('processes.download', $process) }}">
+                        <a target="_blank" href="{{ route('processes.download', $process) }}">
                             {{ basename($process->file_save_path) }}
                         </a>
                     @else
